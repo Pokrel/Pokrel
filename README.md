@@ -3,6 +3,7 @@
 With over Eight years of experience as a Linux and DevOps Engineer, I've supported both the production operation of the system and in-house development team throughout the deployment lifecycle. This journey has provided me with a very good understanding of the software development lifecycle, fundamental industry systems and technologies.
 
 Experienced IT/DevOps professional based in Sydney, with a strong background in Linux, networking, server administration, AWS, Docker and infrastructure operations.
+
 I'm currently available for immediate freelance, casual or on-call assignments.
 
 I'm happy to take on challenging technical work, including troubleshooting, hardware replacement, network support, server maintenance, data-centre remote hands and after-hours emergency callouts.
