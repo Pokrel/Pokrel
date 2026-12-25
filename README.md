@@ -2,7 +2,13 @@
 
 With over Eight years of experience as a Linux and DevOps Engineer, I've supported both the production operation of the system and in-house development team throughout the deployment lifecycle. This journey has provided me with a very good understanding of the software development lifecycle, fundamental industry systems and technologies.
 
-Beyond my profession, I’m curious about Astronomy, especially the search for habitable exoplanets. I'm not an astrophysicist, but I believe this is exactly where technology can make a difference. I'm fascinated by nature’s mysteries, and inspired by the power of emerging technologies like Ai, ML and Data Science etc.
+Experienced IT/DevOps professional based in Sydney, with a strong background in Linux, networking, server administration, AWS, Docker and infrastructure operations. 
+I'm currently available for immediate freelance, casual or on-call assignments.
+
+I'm happy to take on challenging technical work, including troubleshooting, hardware replacement, network support, server maintenance, data-centre remote hands and after-hours emergency callouts.
+
+I can travel across Greater Sydney and am availble for short-notice assignments. 
+Do you have any immediate requirements or contractor opportunities? 
 
 ## 🔭 Skills
 - **Operating Systems**: Linux (Redhat, CentOS, Ubuntu)
